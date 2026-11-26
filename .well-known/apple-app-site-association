@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["Q3KA2ZY72Z.com.jorygut.gymbuddi"],
+        "components": [
+          {
+            "/": "/GymBuddi/r/*",
+            "comment": "Shared routine links open the app"
+          }
+        ]
+      }
+    ]
+  }
+}
